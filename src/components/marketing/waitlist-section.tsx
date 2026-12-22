@@ -15,7 +15,7 @@ export function WaitlistSection() {
     <section
       id="waitlist"
       aria-labelledby="waitlist-heading"
-      className="relative scroll-mt-24 overflow-hidden bg-[#e8ece2] py-20 sm:py-24 lg:py-28"
+      className="relative scroll-mt-24 overflow-hidden bg-[#e8ece2] py-10 sm:py-12 lg:py-14"
     >
       <div
         aria-hidden="true"

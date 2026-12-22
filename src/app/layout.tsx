@@ -5,6 +5,7 @@ import { GeistMono } from "geist/font/mono";
 import { SiteHeader } from "@/components/marketing/site-header";
 import { SiteFooter } from "@/components/marketing/site-footer";
 import { HashScroll } from "@/components/marketing/hash-scroll";
+import { WaitlistDialog } from "@/components/marketing/waitlist-dialog";
 import { site } from "@/lib/content";
 import "./globals.css";
 
@@ -97,6 +98,7 @@ export default function RootLayout({
           {children}
         </main>
         <SiteFooter />
+        <WaitlistDialog />
       </body>
     </html>
   );

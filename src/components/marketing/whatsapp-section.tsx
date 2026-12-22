@@ -31,7 +31,7 @@ export function WhatsAppSection() {
     <section
       id="whatsapp"
       aria-labelledby="whatsapp-heading"
-      className="relative overflow-hidden bg-forest py-20 text-cream sm:py-24 lg:py-28"
+      className="relative overflow-hidden bg-forest py-10 text-cream sm:py-12 lg:py-14"
     >
       <div
         aria-hidden="true"

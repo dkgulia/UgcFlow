@@ -109,7 +109,7 @@
   }
 
   .section {
-    padding-block: clamp(84px, 10vw, 140px);
+    padding-block: clamp(40px, 5vw, 56px);
   }
 
   .eyebrow {
