@@ -7,22 +7,22 @@ const points = [
   {
     number: "01",
     title: "Arrives after delivery",
-    copy: "Timed to the moment the product is in their hands, not at checkout.",
+    copy: "Designed to be timed to the moment the product is in their hands, not at checkout.",
   },
   {
     number: "02",
     title: "One tap to respond",
-    copy: "No forms, no password and no app to download.",
+    copy: "Designed to need no forms, no password and no app to download.",
   },
   {
     number: "03",
     title: "Room for the real story",
-    copy: "Customers can add a review, a photo or a short video in the same thread.",
+    copy: "Customers will be able to add a review, a photo or a short video in the same thread.",
   },
   {
     number: "04",
     title: "In your brand's voice",
-    copy: "Your words, your tone and your timing. UGCFlow handles the mechanics.",
+    copy: "Your words, your tone and your timing. UGCFlow is being built to handle the mechanics.",
   },
 ];
 
@@ -96,10 +96,10 @@ export function WhatsAppSection() {
 
             <Reveal delay={210}>
               <Link
-                href="#shopify"
+                href="/shopify-review-collection"
                 className="focus-ring group mt-8 inline-flex items-center gap-2 rounded text-[12px] font-medium text-cream/65 transition-colors hover:text-cream"
               >
-                See how setup works
+                See how Shopify setup works
                 <ArrowRight
                   className="size-3.5 transition-transform duration-200 group-hover:translate-x-0.5"
                   strokeWidth={1.7}

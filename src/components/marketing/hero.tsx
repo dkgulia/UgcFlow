@@ -36,10 +36,10 @@ export function Hero() {
 
             <Reveal delay={140}>
               <p className="body-copy-lg mt-7 max-w-[540px]">
-                Automatically collect product reviews, customer photos and
-                videos through WhatsApp after every delivery. UGCFlow connects
-                with your Shopify store and handles the follow-ups, so your team
-                doesn&apos;t have to chase customers.
+                UGCFlow is being built to collect product reviews, customer
+                photos and videos through WhatsApp after delivery. It is
+                designed to connect with your Shopify store and handle the
+                follow-ups, so your team doesn&apos;t have to chase customers.
               </p>
             </Reveal>
 
@@ -80,6 +80,10 @@ export function Hero() {
                 <span className="inline-flex items-center gap-1.5 px-1">
                   <Check className="size-3" strokeWidth={2} aria-hidden="true" />
                   Built for Indian D2C
+                </span>
+                <span className="inline-flex items-center gap-2 rounded-full border border-line bg-paper px-3 py-1.5">
+                  <span className="size-1.5 rounded-full bg-accent" aria-hidden="true" />
+                  Early access · in active build
                 </span>
               </div>
             </Reveal>

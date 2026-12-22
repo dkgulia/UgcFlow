@@ -27,30 +27,45 @@ const instrumentSerif = localFont({
   preload: true,
 });
 
+const verification: Metadata["verification"] = {};
+if (process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION) {
+  verification.google = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION;
+}
+if (process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION) {
+  verification.other = {
+    "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION,
+  };
+}
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "UGCFlow: Turn delivered orders into customer stories",
-    template: "%s · UGCFlow",
+    default:
+      "UGCFlow | WhatsApp Review & UGC Collection for Shopify D2C Brands",
+    template: "%s | UGCFlow",
   },
   description: site.description,
   applicationName: "UGCFlow",
+  authors: [{ name: "UGCFlow Editorial" }],
+  creator: "UGCFlow",
+  publisher: "UGCFlow",
   keywords: [
     "UGCFlow",
-    "Shopify reviews app",
+    "Shopify review collection",
     "WhatsApp review collection",
-    "UGC platform India",
-    "D2C skincare reviews",
-    "customer photo collection",
-    "post-purchase automation",
+    "UGC collection platform",
+    "Shopify review app for D2C brands",
+    "beauty and skincare product reviews",
+    "customer photo and video reviews",
   ],
   category: "technology",
+  ...(Object.keys(verification).length > 0 ? { verification } : {}),
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: site.url,
     siteName: "UGCFlow",
-    title: "UGCFlow: Turn delivered orders into customer stories",
+    title: "UGCFlow | WhatsApp Review & UGC Collection for Shopify D2C Brands",
     description: site.description,
     images: [
       {
@@ -63,7 +78,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "UGCFlow: Turn delivered orders into customer stories",
+    title: "UGCFlow | WhatsApp Review & UGC Collection for Shopify D2C Brands",
     description: site.description,
     images: ["/og.png"],
   },

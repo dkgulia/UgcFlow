@@ -33,8 +33,9 @@ export function DashboardSection() {
           <Reveal delay={90}>
             <div className="max-w-[440px] lg:pb-2">
               <p className="body-copy">
-                Review requests, customer replies, photos and videos come
-                together in one workspace your team can actually use.
+                Review requests, customer replies, photos and videos are being
+                designed to come together in one workspace your team can
+                actually use.
               </p>
               <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2">
                 {highlights.map((item) => (

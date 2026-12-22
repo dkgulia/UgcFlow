@@ -1,56 +1,56 @@
 import { Mail, Plus } from "lucide-react";
 import { Reveal } from "@/components/ui/reveal";
 
-const faqs = [
+export const faqs = [
   {
     question: "What is UGCFlow?",
     answer:
-      "UGCFlow is a post-purchase tool for Shopify brands. It is designed to send personalized WhatsApp review requests after delivery and collect customer reviews, photos and videos in one dashboard. UGCFlow is currently in build with early Indian D2C brands.",
+      "UGCFlow is being built as a post-purchase review and UGC collection tool for Shopify brands. It is designed to send personalized WhatsApp review requests after delivery and collect customer reviews, photos and videos in one dashboard. UGCFlow is pre-launch and in active build with early Indian D2C brands.",
   },
   {
     question: "Does UGCFlow work with Shopify?",
     answer:
-      "Yes. UGCFlow is built around Shopify. Once your store is connected, it syncs eligible orders and delivery status so review requests can be timed to each delivery. Early access brands will connect their store during onboarding.",
+      "UGCFlow is being built around Shopify. Once a store is connected, it is designed to sync eligible orders and delivery status so review requests can be timed to each delivery. Early access brands will connect their store during onboarding and confirm what is available.",
   },
   {
     question: "How does WhatsApp review collection work?",
     answer:
-      "After a delivery, UGCFlow sends a review request through WhatsApp. Customers can reply in the same conversation with a rating, a review, a photo or a short video. Submissions are linked to the customer, order and product.",
+      "The planned workflow is simple: after a delivery, UGCFlow sends a review request through WhatsApp. Customers reply in the same conversation with a rating, a review, a photo or a short video. Submissions are being designed to stay linked to the customer, order and product.",
   },
   {
     question: "When do customers receive review requests?",
     answer:
-      "Requests are sent after an order is marked as delivered, with a delay you choose so the customer has time to try the product. You set the timing and message content during setup.",
+      "Requests are designed to be sent after an order is marked as delivered, with a delay you choose so the customer has time to try the product. Timing and message content will be confirmed during onboarding.",
   },
   {
     question: "Can customers submit photos and videos?",
     answer:
-      "Yes. Customers can share photos and short videos directly in the WhatsApp conversation. The media is collected alongside the review in your UGCFlow dashboard.",
+      "The planned workflow lets customers share photos and short videos directly in the WhatsApp conversation. The media is being designed to sit alongside the review in your UGCFlow dashboard.",
   },
   {
     question: "Do I need WhatsApp Business?",
     answer:
-      "Yes. UGCFlow is built for WhatsApp Business messaging. Your brand will need a WhatsApp Business account before review requests can be sent. The exact sender setup is confirmed during onboarding.",
+      "Yes. UGCFlow is being built for WhatsApp Business messaging. Your brand will need a WhatsApp Business account before review requests can be sent. The exact sender setup will be confirmed during onboarding.",
   },
   {
     question: "Do I need approved WhatsApp message templates?",
     answer:
-      "Yes. Review requests use message templates that need to be approved before messages can be sent. We will confirm the template details and approval steps with early access brands.",
+      "Yes. Review requests will use message templates that need to be approved before messages can be sent. We will confirm the template details and approval steps with early access brands.",
   },
   {
     question: "Do customers need to opt in?",
     answer:
-      "Yes. WhatsApp messaging requires customer consent. UGCFlow is designed around opt-in and opt-out, and only customers who have agreed to receive messages should be contacted.",
+      "Yes. WhatsApp messaging requires customer consent. UGCFlow is being designed around opt-in and opt-out, and only customers who have agreed to receive messages should be contacted.",
   },
   {
     question: "Can I manage customer submissions from one dashboard?",
     answer:
-      "Yes. Reviews, photos and videos are organized in the UGCFlow dashboard, with the customer, order and product attached to each submission. You can review and manage submissions from one workspace.",
+      "The planned dashboard is being designed to organize reviews, photos and videos, with the customer, order and product attached to each submission so you can review and manage feedback from one workspace.",
   },
   {
     question: "Which types of brands is UGCFlow designed for?",
     answer:
-      "UGCFlow is designed for Indian skincare, beauty and personal-care brands on Shopify, especially stores processing around 100 to 3,000 orders per month.",
+      "UGCFlow is initially designed for Indian skincare, beauty and personal-care brands on Shopify, especially stores processing around 100 to 3,000 orders per month.",
   },
   {
     question: "Is UGCFlow available now?",

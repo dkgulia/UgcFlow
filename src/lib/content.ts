@@ -74,8 +74,8 @@ export const images = {
 export const navLinks = [
   { label: "Product", href: "#product" },
   { label: "How it works", href: "#how-it-works" },
-  { label: "For brands", href: "#for-brands" },
-  { label: "About", href: "#about" },
+  { label: "Review collection", href: "/shopify-review-collection" },
+  { label: "Blog", href: "/blog" },
 ] as const;
 
 /**
@@ -90,16 +90,17 @@ export const waitlistForm = {
 
 export const footerLinks = {
   product: [
+    { label: "Shopify review collection", href: "/shopify-review-collection" },
+    { label: "WhatsApp review collection", href: "/whatsapp-review-collection" },
+    { label: "UGC collection platform", href: "/ugc-collection-platform" },
+    { label: "Beauty and skincare reviews", href: "/solutions/beauty-skincare" },
     { label: "How it works", href: "/#how-it-works" },
     { label: "Product features", href: "/#product" },
-    { label: "Dashboard preview", href: "/#dashboard" },
-    { label: "Shopify and WhatsApp", href: "/#shopify" },
-    { label: "Join the waitlist", href: waitlistForm.path },
   ],
   company: [
-    { label: "For brands", href: "/#for-brands" },
-    { label: "About", href: "/#about" },
+    { label: "Blog", href: "/blog" },
     { label: "FAQ", href: "/#faq" },
+    { label: "Join the waitlist", href: waitlistForm.path },
     { label: "Contact", href: "mailto:hello@ugcflow.in" },
     { label: "Log in", href: "/login" },
   ],
@@ -111,8 +112,12 @@ export const footerLinks = {
 
 export const site = {
   name: "UGCFlow",
+  parentBrand: "NEXORA",
   email: "hello@ugcflow.in",
+  locale: "en_IN",
   description:
-    "UGCFlow turns delivered Shopify orders into WhatsApp review requests, customer photos and videos for Indian D2C brands.",
-  url: "https://ugcflow.in",
+    "UGCFlow is being built to turn delivered Shopify orders into WhatsApp review requests and customer photos and videos for Indian D2C brands.",
+  url: (
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://ugcflow.nexoraagent.online"
+  ).replace(/\/+$/, ""),
 };

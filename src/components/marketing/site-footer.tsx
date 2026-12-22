@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { footerLinks } from "@/lib/content";
 import { Logo } from "@/components/ui/logo";
@@ -10,8 +11,9 @@ export function SiteFooter() {
           <div className="max-w-sm sm:col-span-2 lg:col-span-1">
             <Logo tone="cream" />
             <p className="mt-5 text-[14px] leading-[1.7] text-cream/60">
-              Turn delivered orders into genuine reviews, customer photos and
-              videos, collected quietly through WhatsApp.
+              UGCFlow is being built to turn delivered orders into genuine
+              reviews, customer photos and videos, collected quietly through
+              WhatsApp.
             </p>
             <div className="mt-6 inline-flex items-center gap-2.5 rounded-full border border-cream/15 px-3 py-1.5 text-[11px] text-cream/55">
               <span className="relative flex size-1.5">
@@ -20,6 +22,21 @@ export function SiteFooter() {
               </span>
               Built in India, for Indian D2C
             </div>
+            <a
+              href="https://www.producthunt.com/products/ugcflow?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-ugcflow"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="focus-ring mt-6 inline-block rounded"
+              aria-label="UGCFlow on Product Hunt"
+            >
+              <Image
+                src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1377395&theme=light&t=1797968129932"
+                alt="UGCFlow - Turn delivered orders into customer stories | Product Hunt"
+                width={250}
+                height={54}
+                unoptimized
+              />
+            </a>
           </div>
 
           <div>
@@ -69,7 +86,7 @@ export function SiteFooter() {
         </div>
 
         <div className="flex flex-col gap-3 border-t border-cream/12 py-6 text-[11px] leading-relaxed text-cream/55 xl:flex-row xl:items-center xl:justify-between xl:gap-8">
-          <p>© 2026 UGCFlow. All rights reserved.</p>
+          <p>© 2026 NEXORA. UGCFlow is a NEXORA product.</p>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
             {footerLinks.legal.map((link) => (
               <Link
@@ -83,7 +100,7 @@ export function SiteFooter() {
           </div>
           <p className="max-w-[560px] xl:text-right">
             Shopify is a trademark of Shopify Inc. WhatsApp is a trademark of
-            Meta Platforms, Inc. UGCFlow is an independent product.
+            Meta Platforms, Inc. UGCFlow is an independent product by NEXORA.
           </p>
         </div>
       </div>

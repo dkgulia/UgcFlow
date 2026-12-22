@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight, Menu, X } from "lucide-react";
@@ -37,7 +38,8 @@ export function SiteHeader() {
     return () => document.removeEventListener("keydown", onKeyDown);
   }, [open]);
 
-  const sectionHref = (hash: string) => (isHome ? hash : `/${hash}`);
+  const sectionHref = (href: string) =>
+    href.startsWith("#") ? (isHome ? href : `/${href}`) : href;
 
   return (
     <header
@@ -72,7 +74,23 @@ export function SiteHeader() {
             </nav>
           </div>
 
-          <div className="hidden items-center lg:flex">
+          <div className="hidden items-center gap-3 lg:flex">
+            <a
+              href="https://www.producthunt.com/products/ugcflow?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-ugcflow"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="focus-ring inline-block rounded"
+              aria-label="UGCFlow on Product Hunt"
+            >
+              <Image
+                src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1377395&theme=light&t=1797968129932"
+                alt="UGCFlow - Turn delivered orders into customer stories | Product Hunt"
+                width={250}
+                height={54}
+                unoptimized
+                className="h-9 w-auto"
+              />
+            </a>
             <ButtonLink
               href={sectionHref(waitlistForm.hash)}
               withArrow
@@ -83,6 +101,22 @@ export function SiteHeader() {
           </div>
 
           <div className="flex items-center gap-2 lg:hidden">
+            <a
+              href="https://www.producthunt.com/products/ugcflow?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-ugcflow"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="focus-ring inline-block rounded"
+              aria-label="UGCFlow on Product Hunt"
+            >
+              <Image
+                src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1377395&theme=light&t=1797968129932"
+                alt="UGCFlow - Turn delivered orders into customer stories | Product Hunt"
+                width={250}
+                height={54}
+                unoptimized
+                className="h-8 w-auto"
+              />
+            </a>
             <div className="hidden min-[480px]:block">
               <ButtonLink
                 href={sectionHref(waitlistForm.hash)}

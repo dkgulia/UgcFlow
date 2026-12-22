@@ -1,13 +1,20 @@
 import type { Metadata } from "next";
 import { LegalLayout, type LegalSection } from "@/components/marketing/legal-layout";
+import { JsonLd } from "@/components/seo/json-ld";
+import {
+  breadcrumbSchema,
+  createMetadata,
+  webPageSchema,
+} from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Terms of use",
-  description:
-    "The terms that apply when you use the UGCFlow pre-launch website and join the early-access waitlist.",
-  alternates: { canonical: "/terms" },
-  robots: { index: true, follow: true },
-};
+const termsDescription =
+  "The terms that apply when you use the UGCFlow pre-launch website and join the early-access waitlist, including the limits of product previews.";
+
+export const metadata: Metadata = createMetadata({
+  title: "Terms of Use | UGCFlow",
+  description: termsDescription,
+  path: "/terms",
+});
 
 const sections: LegalSection[] = [
   {
@@ -16,7 +23,7 @@ const sections: LegalSection[] = [
     content: (
       <>
         <p>
-          These terms apply to <strong>ugcflow.in</strong> and the early-access
+          These terms apply to <strong>ugcflow.nexoraagent.online</strong> and the early-access
           form on it. By using this website, you agree to them. If you do not
           agree, please do not use the site.
         </p>
@@ -219,7 +226,7 @@ const sections: LegalSection[] = [
         <p>
           Questions about these terms? Email{" "}
           <a href="mailto:hello@ugcflow.in">hello@ugcflow.in</a>. UGCFlow is an
-          independent product built in India.
+          independent product by NEXORA, built in India.
         </p>
       </>
     ),
@@ -228,7 +235,21 @@ const sections: LegalSection[] = [
 
 export default function TermsPage() {
   return (
-    <LegalLayout
+    <>
+      <JsonLd
+        data={[
+          webPageSchema({
+            name: "Terms of Use | UGCFlow",
+            description: termsDescription,
+            path: "/terms",
+          }),
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Terms of Use", path: "/terms" },
+          ]),
+        ]}
+      />
+      <LegalLayout
       eyebrow="Legal · Terms"
       title={
         <>
@@ -237,8 +258,9 @@ export default function TermsPage() {
         </>
       }
       intro="The basics of using this pre-launch website, joining the waitlist, and understanding what our product previews do and do not represent."
-      updated="1 December 2026"
+      updated="23 December 2026"
       sections={sections}
     />
+    </>
   );
 }

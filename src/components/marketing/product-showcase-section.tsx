@@ -1,5 +1,6 @@
 import {
   ArrowRight,
+  ArrowUpRight,
   Camera,
   LayoutDashboard,
   MessageCircle,
@@ -20,7 +21,9 @@ const features = [
     label: "WhatsApp automation",
     icon: MessageCircle,
     title: "WhatsApp Automation",
-    copy: "Send personalized review requests after delivery and manage follow-ups without manually tracking every order.",
+    copy: "Designed to send personalized review requests after delivery and manage follow-ups without manually tracking every order.",
+    href: "/whatsapp-review-collection",
+    linkLabel: "Explore WhatsApp review collection",
     visual: <WhatsAppAutomationMockup />,
   },
   {
@@ -28,7 +31,9 @@ const features = [
     label: "Reviews",
     icon: Star,
     title: "Review Collection",
-    copy: "Collect customer feedback and associate submissions with the relevant products and orders.",
+    copy: "Designed to collect customer feedback and associate submissions with the relevant products and orders.",
+    href: "/shopify-review-collection",
+    linkLabel: "Explore Shopify review collection",
     visual: <ReviewCollectionMockup />,
   },
   {
@@ -36,7 +41,9 @@ const features = [
     label: "Photos and video",
     icon: Camera,
     title: "Photo and Video UGC",
-    copy: "Make it easy for customers to share real product experiences through photos and videos.",
+    copy: "Designed to make it easy for customers to share real product experiences through photos and videos.",
+    href: "/ugc-collection-platform",
+    linkLabel: "Explore UGC collection",
     visual: <MediaCollectionMockup />,
   },
   {
@@ -44,7 +51,9 @@ const features = [
     label: "Dashboard",
     icon: LayoutDashboard,
     title: "UGC Management Dashboard",
-    copy: "Manage customer submissions, reviews and media from one organized workspace.",
+    copy: "Designed to organize customer submissions, reviews and media in one workspace.",
+    href: "/shopify-review-collection",
+    linkLabel: "See the review workflow",
     visual: <ManagementDashboardMockup />,
   },
 ];
@@ -64,7 +73,7 @@ export function ProductShowcaseSection() {
               id="product-heading"
               className="display mt-7 max-w-[640px] text-[clamp(2.7rem,5vw,4.8rem)]"
             >
-              Everything you need to collect customer{" "}
+              Everything we&apos;re building to collect customer{" "}
               <em className="serif italic text-accent-ink">stories.</em>
             </h2>
           </Reveal>
@@ -119,6 +128,17 @@ export function ProductShowcaseSection() {
                   <p className="mt-2.5 max-w-[440px] text-[13.5px] leading-[1.65] text-muted">
                     {feature.copy}
                   </p>
+                  <Link
+                    href={feature.href}
+                    className="focus-ring group mt-4 inline-flex w-fit items-center gap-1.5 rounded text-[12px] font-[540] text-accent-ink transition-colors hover:text-ink"
+                  >
+                    {feature.linkLabel}
+                    <ArrowUpRight
+                      className="size-3.5 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                      strokeWidth={1.7}
+                      aria-hidden="true"
+                    />
+                  </Link>
 
                   <div className="mt-7 md:mt-auto md:pt-8">{feature.visual}</div>
                 </article>

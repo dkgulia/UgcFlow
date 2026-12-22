@@ -55,21 +55,21 @@ const steps = [
     number: "01",
     tag: "Connect",
     title: "Connect your Shopify store.",
-    copy: "Connect your store once. UGCFlow syncs eligible orders and tracks delivery status.",
+    copy: "Connect your store once. UGCFlow is designed to sync eligible Shopify orders and delivery status.",
     visual: <OrderSyncMockup />,
   },
   {
     number: "02",
     tag: "Send",
     title: "Send WhatsApp follow-ups.",
-    copy: "A personalized, on-brand WhatsApp message reaches customers after delivery, asking about their product experience.",
+    copy: "An approved, personalized WhatsApp message is designed to reach customers after delivery, asking about their product experience.",
     visual: <FollowUpMockup />,
   },
   {
     number: "03",
     tag: "Collect",
     title: "Collect reviews and UGC.",
-    copy: "Customers share feedback, photos and videos. Everything arrives in one dashboard, ready for your team to review and manage.",
+    copy: "Customers will be able to share feedback, photos and videos in the thread. Submissions are being designed to land in one dashboard for your team to review and manage.",
     visual: <ReviewMockup />,
   },
 ];
@@ -96,8 +96,8 @@ export function HowItWorksSection() {
           <Reveal delay={90}>
             <div className="max-w-[410px] lg:pb-2">
               <p className="body-copy">
-                A simple three-step process that turns fulfilled orders into
-                authentic customer experiences.
+                A simple three-step workflow we are building to turn fulfilled
+                orders into authentic customer experiences.
               </p>
               <Link
                 href={waitlistForm.hash}

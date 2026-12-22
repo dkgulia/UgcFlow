@@ -1,13 +1,20 @@
 import type { Metadata } from "next";
 import { LegalLayout, type LegalSection } from "@/components/marketing/legal-layout";
+import { JsonLd } from "@/components/seo/json-ld";
+import {
+  breadcrumbSchema,
+  createMetadata,
+  webPageSchema,
+} from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Privacy policy",
-  description:
-    "How UGCFlow handles the information you share on our pre-launch website, including the early-access waitlist.",
-  alternates: { canonical: "/privacy" },
-  robots: { index: true, follow: true },
-};
+const privacyDescription =
+  "How UGCFlow handles the information you share on our pre-launch website, including the early-access waitlist, and how to ask us to change or remove it.";
+
+export const metadata: Metadata = createMetadata({
+  title: "Privacy Policy | UGCFlow",
+  description: privacyDescription,
+  path: "/privacy",
+});
 
 const sections: LegalSection[] = [
   {
@@ -17,7 +24,7 @@ const sections: LegalSection[] = [
       <>
         <p>
           UGCFlow is a pre-launch product for Indian D2C brands. This policy
-          explains what we collect on <strong>ugcflow.in</strong>, why we collect
+          explains what we collect on <strong>ugcflow.nexoraagent.online</strong>, why we collect
           it, and the choices you have.
         </p>
         <p>
@@ -223,7 +230,7 @@ const sections: LegalSection[] = [
         <p>
           For any question about this policy or your information, email{" "}
           <a href="mailto:hello@ugcflow.in">hello@ugcflow.in</a>. UGCFlow is an
-          independent product built in India.
+          independent product by NEXORA, built in India.
         </p>
       </>
     ),
@@ -232,7 +239,21 @@ const sections: LegalSection[] = [
 
 export default function PrivacyPage() {
   return (
-    <LegalLayout
+    <>
+      <JsonLd
+        data={[
+          webPageSchema({
+            name: "Privacy Policy | UGCFlow",
+            description: privacyDescription,
+            path: "/privacy",
+          }),
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Privacy Policy", path: "/privacy" },
+          ]),
+        ]}
+      />
+      <LegalLayout
       eyebrow="Legal · Privacy"
       title={
         <>
@@ -241,8 +262,9 @@ export default function PrivacyPage() {
         </>
       }
       intro="A plain-language account of what this pre-launch website collects, why it collects it, and how you can ask us to change or remove it."
-      updated="1 December 2026"
+      updated="23 December 2026"
       sections={sections}
     />
+    </>
   );
 }
