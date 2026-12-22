@@ -45,7 +45,6 @@ export function OrderSyncMockup() {
           <div className="relative h-12 w-10 shrink-0 overflow-hidden rounded-[5px] bg-[#e9e4d9]">
             <ImageWithFallback
               src={images.heroSerum.src}
-              fallbackSrc={images.heroSerum.fallback}
               alt=""
               fill
               sizes="40px"
@@ -214,7 +213,6 @@ export function ReviewMockup() {
           <div className="relative aspect-[4/3] overflow-hidden rounded-[4px]">
             <ImageWithFallback
               src={images.ugcHands.src}
-              fallbackSrc={images.ugcHands.fallback}
               alt=""
               fill
               sizes="120px"
@@ -224,7 +222,6 @@ export function ReviewMockup() {
           <div className="relative aspect-[4/3] overflow-hidden rounded-[4px]">
             <ImageWithFallback
               src={images.serumLinen.src}
-              fallbackSrc={images.serumLinen.fallback}
               alt=""
               fill
               sizes="100px"
@@ -234,7 +231,6 @@ export function ReviewMockup() {
           <div className="relative flex aspect-[4/3] items-center justify-center overflow-hidden rounded-[4px] bg-[#e9e3d7]">
             <ImageWithFallback
               src={images.clayMask.src}
-              fallbackSrc={images.clayMask.fallback}
               alt=""
               fill
               sizes="100px"

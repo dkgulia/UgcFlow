@@ -234,7 +234,6 @@ export function DashboardMockup() {
                   <div className="relative size-7 shrink-0 overflow-hidden rounded-[4px] bg-sand">
                     <ImageWithFallback
                       src={row.image.src}
-                      fallbackSrc={row.image.fallback}
                       alt=""
                       fill
                       sizes="28px"
@@ -257,7 +256,7 @@ export function DashboardMockup() {
                       row.status === "New"
                         ? "shrink-0 rounded-[3px] bg-[#e9eee1] px-1.5 py-0.5 text-[5px] font-medium text-[#55664a]"
                         : row.status === "In review"
-                          ? "shrink-0 rounded-[3px] bg-[#f3eee3] px-1.5 py-0.5 text-[5px] font-medium text-[#806b45]"
+                          ? "shrink-0 rounded-[3px] bg-[#f3eee3] px-1.5 py-0.5 text-[5px] font-medium text-[#73603c]"
                           : "shrink-0 rounded-[3px] bg-[#e9eee1] px-1.5 py-0.5 text-[5px] font-medium text-[#55664a]"
                     }
                   >
@@ -282,7 +281,6 @@ export function DashboardMockup() {
                 <div className="relative size-12 shrink-0 overflow-hidden rounded-[5px] bg-sand">
                   <ImageWithFallback
                     src={images.ugcHands.src}
-                    fallbackSrc={images.ugcHands.fallback}
                     alt=""
                     fill
                     sizes="48px"

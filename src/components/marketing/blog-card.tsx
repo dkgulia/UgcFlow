@@ -28,7 +28,6 @@ export function BlogCard({
       >
         <ImageWithFallback
           src={post.image.src}
-          fallbackSrc={post.image.fallback}
           alt=""
           fill
           sizes={

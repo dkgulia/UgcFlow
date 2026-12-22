@@ -55,12 +55,13 @@ export function DashboardSection() {
         </div>
 
         <Reveal delay={120}>
-          <figure
-            className="mt-12 lg:mt-14"
-            role="img"
-            aria-label="Illustrative UGCFlow dashboard showing review requests sent, reviews collected, photos and videos collected, response rate and recent submissions with customer, product and submission status."
-          >
-            <DashboardMockup />
+          <figure className="mt-12 lg:mt-14">
+            <div
+              role="img"
+              aria-label="Illustrative UGCFlow dashboard showing review requests sent, reviews collected, photos and videos collected, response rate and recent submissions with customer, product and submission status."
+            >
+              <DashboardMockup />
+            </div>
             <figcaption className="mt-4 flex flex-col gap-3 text-[10.5px] leading-relaxed text-muted sm:flex-row sm:items-center sm:justify-between">
               <span className="max-w-[640px]">
                 Illustrative dashboard. All metrics and submissions are sample

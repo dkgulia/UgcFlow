@@ -37,7 +37,6 @@ export function ForBrandsSection() {
                   <div className="relative aspect-[4/5]">
                     <ImageWithFallback
                       src={images.ritualHands.src}
-                      fallbackSrc={images.ritualHands.fallback}
                       alt="A customer in a white robe applying a serum from a blue glass bottle."
                       fill
                       sizes="(max-width: 1024px) 80vw, 420px"
@@ -49,7 +48,6 @@ export function ForBrandsSection() {
                   <div className="relative aspect-square">
                     <ImageWithFallback
                       src={images.beautyFlatlay.src}
-                      fallbackSrc={images.beautyFlatlay.fallback}
                       alt="A warm-toned flatlay of beauty tools and makeup."
                       fill
                       sizes="(max-width: 1024px) 40vw, 220px"

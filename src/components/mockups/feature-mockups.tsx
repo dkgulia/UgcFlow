@@ -191,7 +191,6 @@ export function MediaCollectionMockup() {
         <div className="relative aspect-[4/3] overflow-hidden rounded-[5px] bg-sand">
           <ImageWithFallback
             src={images.ugcHands.src}
-            fallbackSrc={images.ugcHands.fallback}
             alt=""
             fill
             sizes="140px"
@@ -204,7 +203,6 @@ export function MediaCollectionMockup() {
         <div className="relative aspect-[4/3] overflow-hidden rounded-[5px] bg-sand">
           <ImageWithFallback
             src={images.clayMask.src}
-            fallbackSrc={images.clayMask.fallback}
             alt=""
             fill
             sizes="140px"
@@ -223,7 +221,6 @@ export function MediaCollectionMockup() {
         <div className="relative aspect-[4/3] overflow-hidden rounded-[5px] bg-sand">
           <ImageWithFallback
             src={images.beautyFlatlay.src}
-            fallbackSrc={images.beautyFlatlay.fallback}
             alt=""
             fill
             sizes="140px"
@@ -324,7 +321,7 @@ export function ManagementDashboardMockup() {
                 row.status === "New"
                   ? "rounded-[3px] bg-[#e9eee1] px-1 py-0.5 text-[5px] font-medium text-[#55664a]"
                   : row.status === "In review"
-                    ? "rounded-[3px] bg-[#f3eee3] px-1 py-0.5 text-[5px] font-medium text-[#806b45]"
+                    ? "rounded-[3px] bg-[#f3eee3] px-1 py-0.5 text-[5px] font-medium text-[#73603c]"
                     : "rounded-[3px] bg-[#e9eee1] px-1 py-0.5 text-[5px] font-medium text-[#55664a]"
               }
             >

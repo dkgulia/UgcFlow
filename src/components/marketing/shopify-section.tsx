@@ -199,7 +199,7 @@ function ShopifyFlowMockup() {
                     className={
                       order.status === "Delivered"
                         ? "rounded-[3px] bg-[#e9eee1] px-1.5 py-0.5 text-[5.5px] font-medium text-[#55664a]"
-                        : "rounded-[3px] bg-[#f1ece2] px-1.5 py-0.5 text-[5.5px] font-medium text-[#806b45]"
+                        : "rounded-[3px] bg-[#f1ece2] px-1.5 py-0.5 text-[5.5px] font-medium text-[#73603c]"
                     }
                   >
                     {order.status}

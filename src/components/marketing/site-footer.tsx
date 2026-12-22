@@ -109,9 +109,7 @@ export function SiteFooter() {
         aria-hidden="true"
         className="pointer-events-none select-none overflow-hidden"
       >
-        <div className="whitespace-nowrap px-4 pb-2 text-center font-[560] leading-[0.72] tracking-[-0.085em] text-cream/[0.045] [font-size:clamp(6rem,19vw,17rem)]">
-          UGCFlow
-        </div>
+        <div className="whitespace-nowrap px-4 pb-2 text-center font-[560] leading-[0.72] tracking-[-0.085em] text-cream/[0.045] [font-size:clamp(6rem,19vw,17rem)] before:block before:content-['UGCFlow']" />
       </div>
     </footer>
   );

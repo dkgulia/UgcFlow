@@ -84,7 +84,7 @@ function PhoneFrame() {
                   <p className="text-[8.5px] leading-[1.5] text-[#38472f]">
                     Loved the product!
                   </p>
-                  <p className="mt-1 flex items-center justify-end gap-1 text-[5.5px] text-[#6d7c61]">
+                  <p className="mt-1 flex items-center justify-end gap-1 text-[5.5px] text-[#4f6145]">
                     10:03
                     <CheckCheck className="size-2 text-[#607653]" strokeWidth={2.2} />
                   </p>
@@ -105,7 +105,7 @@ function PhoneFrame() {
                   <p className="text-[8.5px] leading-[1.5] text-[#38472f]">
                     Sure! Here is my review.
                   </p>
-                  <p className="mt-1 flex items-center justify-end gap-1 text-[5.5px] text-[#6d7c61]">
+                  <p className="mt-1 flex items-center justify-end gap-1 text-[5.5px] text-[#4f6145]">
                     10:05
                     <CheckCheck className="size-2 text-[#607653]" strokeWidth={2.2} />
                   </p>
@@ -116,7 +116,6 @@ function PhoneFrame() {
                 <div className="relative aspect-[4/3] overflow-hidden rounded-[7px] bg-sand">
                   <ImageWithFallback
                     src={images.serumLinen.src}
-                    fallbackSrc={images.serumLinen.fallback}
                     alt=""
                     fill
                     sizes="230px"
@@ -129,7 +128,7 @@ function PhoneFrame() {
                 <p className="px-1.5 pb-0.5 pt-1 text-[7.5px] leading-[1.45] text-[#38472f]">
                   My little evening ritual ✨
                 </p>
-                <p className="flex items-center justify-end gap-1 px-1.5 pb-0.5 text-[5.5px] text-[#6d7c61]">
+                <p className="flex items-center justify-end gap-1 px-1.5 pb-0.5 text-[5.5px] text-[#4f6145]">
                   10:06
                   <CheckCheck className="size-2 text-[#607653]" strokeWidth={2.2} />
                 </p>
@@ -170,7 +169,6 @@ function ProductPhoto() {
       <div className="relative aspect-[4/5]">
         <ImageWithFallback
           src={images.heroSerum.src}
-          fallbackSrc={images.heroSerum.fallback}
           alt=""
           fill
           sizes="(max-width: 768px) 40vw, 220px"
@@ -224,12 +222,12 @@ function FloatingReview() {
 
 export function WhatsAppUnderstudy() {
   return (
-    <figure
-      className="relative mx-auto w-full max-w-[540px]"
-      role="img"
-      aria-label="Illustrative WhatsApp-style conversation: a brand asks a customer about their delivery, the customer shares a review and a product photo, and a review card linked to an order sits alongside."
-    >
-      <div className="relative hidden md:block">
+    <figure className="relative mx-auto w-full max-w-[540px]">
+      <div
+        role="img"
+        aria-label="Illustrative WhatsApp-style conversation: a brand asks a customer about their delivery, the customer shares a review and a product photo, and a review card linked to an order sits alongside."
+      >
+        <div className="relative hidden md:block">
         <div className="absolute left-0 top-12 z-10 w-[34%] -rotate-[2.5deg]">
           <div className="drift-small" style={{ "--drift-delay": "900ms" } as React.CSSProperties}>
             <ProductPhoto />
@@ -264,6 +262,7 @@ export function WhatsAppUnderstudy() {
             </p>
           </div>
         </div>
+      </div>
       </div>
 
       <figcaption className="mt-8 flex items-center justify-between gap-4 text-[9px] uppercase tracking-[0.08em] text-cream/55 md:mt-10">

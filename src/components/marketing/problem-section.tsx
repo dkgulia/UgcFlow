@@ -55,7 +55,6 @@ export function ProblemSection() {
                   <div className="relative aspect-[5/4]">
                     <ImageWithFallback
                       src={images.ugcHands.src}
-                      fallbackSrc={images.ugcHands.fallback}
                       alt="A customer holding a glass serum bottle above an open book in warm afternoon light."
                       fill
                       sizes="(max-width: 1024px) 90vw, 470px"
@@ -81,8 +80,11 @@ export function ProblemSection() {
           <div className="lg:pt-14">
             <ol>
               {problems.map((problem, index) => (
-                <Reveal key={problem.number} delay={index * 70}>
-                  <li className="group border-t border-line py-7 last:border-b sm:py-9">
+                <li
+                  key={problem.number}
+                  className="group border-t border-line py-7 last:border-b sm:py-9"
+                >
+                  <Reveal delay={index * 70}>
                     <div className="flex gap-5 sm:gap-8">
                       <span className="pt-1 font-mono text-[10px] tracking-[0.08em] text-muted">
                         {problem.number}
@@ -100,8 +102,8 @@ export function ProblemSection() {
                         />
                       </div>
                     </div>
-                  </li>
-                </Reveal>
+                  </Reveal>
+                </li>
               ))}
             </ol>
 

@@ -5,12 +5,12 @@ import { AvatarMark, MockTag, Stars } from "@/components/mockups/shared";
 
 export function HeroComposition() {
   return (
-    <figure
-      className="relative mx-auto w-full min-w-0 max-w-[610px]"
-      role="img"
-      aria-label="An illustrative UGCFlow preview: a customer chat, a sample review, a customer product photo and a small campaign dashboard."
-    >
-      <div className="relative aspect-[4/5] min-h-[460px] w-full min-w-0 overflow-hidden rounded-[26px] border border-line/80 bg-[#e8e8df] sm:min-h-0 sm:aspect-[610/650] sm:rounded-[30px] lg:aspect-[610/780] xl:aspect-[610/650]">
+    <figure className="relative mx-auto w-full min-w-0 max-w-[610px]">
+      <div
+        role="img"
+        aria-label="An illustrative UGCFlow preview: a customer chat, a sample review, a customer product photo and a small campaign dashboard."
+        className="relative aspect-[4/5] min-h-[460px] w-full min-w-0 overflow-hidden rounded-[26px] border border-line/80 bg-[#e8e8df] sm:min-h-0 sm:aspect-[610/650] sm:rounded-[30px] lg:aspect-[610/780] xl:aspect-[610/650]"
+      >
         {/* Fine grid + quiet geometric stage */}
         <div
           aria-hidden="true"
@@ -39,10 +39,10 @@ export function HeroComposition() {
           <div className="relative size-full overflow-hidden rounded-[16px] border-[6px] border-[#fffdf8] bg-sand shadow-[0_28px_60px_-30px_rgba(23,23,23,0.4)] sm:rounded-[18px] sm:border-[7px]">
             <ImageWithFallback
               src={images.heroSerum.src}
-              fallbackSrc={images.heroSerum.fallback}
               alt=""
               fill
-              priority
+              loading="eager"
+              fetchPriority="high"
               sizes="(max-width: 640px) 75vw, (max-width: 1024px) 50vw, 340px"
               className="object-cover"
             />

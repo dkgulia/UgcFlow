@@ -8,7 +8,8 @@ Scope: SEO audit, technical implementation, landing pages, blog, schema, perform
 - **Built:** four commercial landing pages, a blog hub with five practical guides, a shared metadata/schema system, rebuilt dynamic sitemap and robots, truthful pre-launch messaging, internal linking/breadcrumbs, waitlist CTA continuity and an automated SEO validation script.
 - **Fixed:** production canonical host mismatch (legacy `ugcflow.in` → `https://ugcflow.nexoraagent.online`), missing routes (`/blog` 404s), missing structured data, thin sitemap, dead `/#shopify` anchor and dead nav/footer anchors, inherited root OG URL on legal pages, and present-tense product capability claims inconsistent with pre-launch status.
 - **Validated:** lint, TypeScript, production build (21 generated paths), produced 13-URL sitemap, 13 unique titles and descriptions, schema parsing, robots, canonical/OG origins, internal links, hash anchors, `/login` noindex, unknown-route 404; SEO check finished with 0 warnings and 0 errors on the local production build.
-- **Still pending:** production deploy, Search Console/Bing/GA4 setup, Lighthouse/field Core Web Vitals, external rich-results validation, any legal review, and future content from the backlog.
+- **Lighthouse follow-up:** fixed the first audit’s invalid ARIA roles, list markup and contrast failures; switched to local optimized imagery and server-rendered CSS reveal animations. Clean desktop Lighthouse is 99 Performance / 100 Accessibility / 100 Best Practices / 100 SEO; clean mobile Accessibility/Best Practices/SEO are 100, with Performance 77–85 across noisy local runs and remaining mobile LCP to verify after deploy.
+- **Still pending:** production deploy, Search Console/Bing/GA4 setup, field Core Web Vitals, external rich-results validation, any legal review, and future content from the backlog.
 - **Growth approach:** earn relevance around post-delivery review collection, WhatsApp request operations, visual UGC and beauty/skincare feedback; measure with real query and waitlist data rather than invented metrics.
 
 ## 2. Automated validation results
@@ -19,6 +20,8 @@ Scope: SEO audit, technical implementation, landing pages, blog, schema, perform
 | Types | `npx tsc --noEmit` | Pass — no output |
 | Production build | `npm run build` | Pass — Next.js 16.4.6, compiled and generated 21 static/generated page paths; routes include all new pages, sitemap, robots and API |
 | SEO crawl | `npm run seo:check` against local production server (`http://localhost:3100`) | Pass — see below |
+| Lighthouse desktop | clean headless Chrome, local production server | Performance 99, Accessibility 100, Best Practices 100, SEO 100 |
+| Lighthouse mobile | clean headless Chrome, local production server | Accessibility 100, Best Practices 100, SEO 100; Performance 77–85 across repeated local runs |
 
 `npm run seo:check` final output summary:
 
@@ -69,12 +72,12 @@ Additional manual/local verification:
 ## 4. Remaining limitations and risks
 
 - **Not deployed:** all changes are local. Production still needs commit/push/redeploy (commit only when the user asks). Confirm the live site reflects the new host/sitemap after deploy.
-- **No search/performance field data:** no Search Console, Bing, GA4 or Lighthouse/CrUX data was available. No rankings, keyword volumes, organic traffic, Core Web Vitals or conversion lift claims are made.
+- **No search/field performance data:** no Search Console, Bing, GA4 or CrUX field data was available. No rankings, keyword volumes, organic traffic, field Core Web Vitals or conversion lift claims are made; local Lighthouse results are recorded in `SEO/09-PERFORMANCE.md`.
 - **No external validation calls:** rich-results and schema validators were not available in-environment; run Google Rich Results Test and Schema Markup Validator after deploy.
 - **Legal review:** privacy/terms were updated for domain/parent-brand/narrative consistency and schema, not legally reviewed. Any analytics or customer media program should be reviewed before launch.
 - **Website vs product:** this repository is the marketing site/waitlist; no product functionality (Shopify sync, WhatsApp sending, dashboard) exists in this codebase. Planned copy must stay aligned with `SEO_PRODUCT_TRUTH.md` as the product evolves.
 - **Legacy unused components:** commented-out sections (`for-brands-section`, `shopify-section`, `about-section`, `waitlist-section`) still contain older present-tense claims. They are not rendered or indexable now but must be revised before re-enabling.
-- **Performance uncertainty:** homepage has a large raw HTML/RSC payload and client mockups; mobile LCP/INP need real measurement after deploy. No performance scores are claimed.
+- **Performance uncertainty:** homepage has a large raw HTML/RSC payload and detailed mockups; local desktop Lighthouse is 99, while mobile lab LCP remains around 3.7–4.0s under simulated throttling. Real-device mobile LCP/INP need measurement after deploy.
 - **Domain history:** if `ugcflow.in` was ever indexed/linked, its owner must set 301 redirects and handle change-of-address; this repo cannot verify DNS or registrar state.
 - **No pricing, live customer proof or comparison pages** by design — these remain blocked on business facts and product launch.
 
@@ -124,7 +127,7 @@ Additional manual/local verification:
 - [x] Four commercial landing pages and five blog articles implemented with unique content and CTAs.
 - [x] Automated SEO check added and passing with 0 warnings/errors on the local production build.
 - [x] Lint, TypeScript and production build passing.
-- [x] Performance measurements and limitation honesty documented.
+- [x] Local Lighthouse accessibility fixes and desktop/mobile Lighthouse baselines documented with limitations.
 - [x] Measurement plan, 20 opportunities, 5 briefs and 30/60/90 roadmap documented.
 - [ ] Production deploy and live verification (requires user action / explicit commit/push authorization).
 - [ ] GSC/Bing/GA4/PSI external setup (requires account/deployment access).

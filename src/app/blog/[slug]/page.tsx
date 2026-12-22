@@ -59,7 +59,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     headline: post.title,
     description: post.metaDescription,
     path,
-    image: post.image.fallback,
+    image: post.image.src,
     datePublished: post.datePublished,
     dateModified: post.dateModified,
   });
@@ -139,10 +139,10 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             <div className="relative aspect-[16/9] overflow-hidden rounded-[18px] bg-sand sm:aspect-[2.2/1]">
               <ImageWithFallback
                 src={post.image.src}
-                fallbackSrc={post.image.fallback}
                 alt={post.imageAlt}
                 fill
-                priority
+                loading="eager"
+                fetchPriority="high"
                 sizes="(min-width: 1280px) 1200px, 100vw"
                 className="object-cover"
               />
